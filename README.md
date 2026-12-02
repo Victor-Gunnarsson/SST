@@ -2,11 +2,21 @@
 
 ## Syfte
 
-Vi har fått i uppgift att arbeta i grupp med att designa, driftsätta, säkra samt dokumentera serverinfrastukturen för en fiktiv kund. Miljön består av en Linux-server och en Windows-server samt en Windows-klient.
+Vi har fått i uppgift att arbeta i grupp med att designa, driftsätta, säkra samt dokumentera serverinfrastukturen för en fiktiv kund. Miljön består av en Ubuntu-server och en Windows-server samt en Windows-klient.
 
 Active Directory används för att hantera identitet- och behörigheter. Flera gruppolicys är satta för att säkra domänen och de anställdas konton. På Ubuntu-servern körs Samba som hanterar nätverksfildelning samt lagring av backup.
 
-Vi har arbeta tillsammans i grupp men varje medlem har praktiskt gjort varje moment och dokumenterat enskilt där vi i slutskedet kombinerar våra dokumentationer för inlämning.
+Vi har arbetat tillsammans i grupp men varje medlem har praktiskt gjort varje moment och dokumenterat enskilt där vi i slutskedet kombinerar våra dokumentationer för inlämning. Varje dokument i detta repo har jag själv skrivit för hand medan jag arbetat virtuellt med maskinerna.
+
+## Dokumentstruktur
+
+| Dokument                    | Beskrivning                                                                                                                          |
+|-----------------------------|--------------------------------------------------------------------------------------------------------------------------------------|
+| [Linux](Linux.md)                       | Beskriver Ubuntu Server 26.04. Installation och konfigurering av tjänster. Genomgång av en automatiserad installation av Ubuntu Server.              |
+| [Windows och AD](Windows_och_AD.md)              | Beskriver installation och konfiguration av Windows Server 2025 som kör AD DS med domänstruktur och gruppolicys.                                        |
+| [Behörighet och fildelning](Behörighet_och_fildelning.md) | Beskriver behörigheter samt fildelning via Samba på Ubuntu Server 26.04.                                                             |
+| [Härdning](Härdning.md)                    | Beskriver härdningen utförd på både Windows- och Ubuntusystemen. Brandväggar, SSH, rättigheter etc.                                  |
+| [Backup och AI](Backup_och_AI.md)               | Beskriver säkerhetskopiering av AD DS till en extern nätverksutdelning på Ubuntu Server. Återställning av backup samt en AI-reflektion. |
 
 ## Virtualiserad miljö
 
